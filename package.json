@@ -1,0 +1,16 @@
+{
+  "name": "currency-converter-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot (works in groups too) that converts US dollar, Iranian toman and Armenian dram",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dev": "node scripts/dev.js",
+    "set-webhook": "node scripts/set-webhook.js",
+    "set-profile": "node scripts/set-profile.js",
+    "check-rates": "node scripts/check-rates.js"
+  }
+}
